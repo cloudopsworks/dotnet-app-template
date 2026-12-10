@@ -66,7 +66,7 @@ aws:
   # cache_cluster_enabled: true
   # cache_cluster_size: 0.5
   # vpc_link_name: test-link-dev # DEPRECATED
-  # rest_vpc_link_name: test-link-dev # (Optional) use this for REST APIs DEPRECATED
+  # rest_vpc_link_name: test-link # Deprecated; set together with rest_vpc_link.name (same value) for v6.2.1 lookup.
   # rest_vpc_link: # (Optional) use this for REST APIs
   #   name: test-link
   #   server_name: test-api.dev.sample.com
